@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "pandoc": "^0.2.0"
+  },
+  "scripts": {
+    "start": "node ./src/leafjs/project/main.js"
+  }
+}
